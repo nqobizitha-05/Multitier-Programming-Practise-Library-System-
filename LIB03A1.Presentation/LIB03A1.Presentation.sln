@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37012.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LIB03A1.Presentation", "LIB03A1.Presentation.csproj", "{2AF1115E-ECBA-4041-81E7-BF0606460D08}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LIB03A1.BusinessLogic", "..\LIB03A1.BusinessLogic\LIB03A1.BusinessLogic.csproj", "{29AC7500-2388-468B-B182-5C46F612A411}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LIB03A1.DataAccess", "..\LIB03A1.DataAccess\LIB03A1.DataAccess.csproj", "{1AF5B39F-BBB2-4ABF-A647-1F84DE1BF747}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2AF1115E-ECBA-4041-81E7-BF0606460D08}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2AF1115E-ECBA-4041-81E7-BF0606460D08}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2AF1115E-ECBA-4041-81E7-BF0606460D08}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2AF1115E-ECBA-4041-81E7-BF0606460D08}.Release|Any CPU.Build.0 = Release|Any CPU
+		{29AC7500-2388-468B-B182-5C46F612A411}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{29AC7500-2388-468B-B182-5C46F612A411}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{29AC7500-2388-468B-B182-5C46F612A411}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{29AC7500-2388-468B-B182-5C46F612A411}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1AF5B39F-BBB2-4ABF-A647-1F84DE1BF747}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1AF5B39F-BBB2-4ABF-A647-1F84DE1BF747}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1AF5B39F-BBB2-4ABF-A647-1F84DE1BF747}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1AF5B39F-BBB2-4ABF-A647-1F84DE1BF747}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D1D5BF3B-F4B0-4EF1-82C0-D6482EC9458E}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,3 @@
+loanId,bookId,memberEmail,loanDate,status
+L001,B002,member1@library.co.za,2026-03-01,Active
+L002,B001,member2@library.co.za,2026-02-15,Returned

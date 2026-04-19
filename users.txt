@@ -1,0 +1,5 @@
+email,password,name,role
+member1@library.co.za,pass123,Ayanda Mokoena,Member
+member2@library.co.za,pass456,Kagiso Sithole,Member
+librarian1@library.co.za,lib123,Priya Naidoo,Librarian
+admin1@library.co.za,admin123,Sipho Dlamini,Administrator

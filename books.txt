@@ -1,0 +1,5 @@
+bookId,title,author,status
+B001,Clean Code,Robert Martin,Available
+B002,The Pragmatic Programmer,Hunt and Thomas,Borrowed
+B003,Design Patterns,Gang of Four,Available
+B004,Refactoring,Martin Fowler,Reserved
